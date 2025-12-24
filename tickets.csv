@@ -1,0 +1,6 @@
+Ticket_ID,Subject,Description,Category,Priority,Timestamp
+1,Login issue,Unable to login to my account,Account Management,High,2024-01-01
+2,Billing error,Charged twice for monthly plan,Billing Inquiry,Medium,2024-01-02
+3,App crash,App crashes when clicking submit,Bug Report,High,2024-01-03
+4,Feature request,Please add dark mode,Feature Request,Low,2024-01-04
+5,Technical issue,Server timeout error frequently,Technical Issue,High,2024-01-05
